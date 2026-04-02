@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <polygon points="55,10 40,30 25,25 35,45 15,45 35,70 20,85 50,90 65,70 80,85 90,65 70,50 85,30" fill="#ff2020"/>
+  <polygon points="55,10 65,30 85,30 70,50 90,65 75,70 50,90 60,60 40,30" fill="#a00000"/>
+  <polygon points="65,30 85,30 70,50" fill="#ffffff" />
+</svg>

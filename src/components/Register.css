@@ -1,0 +1,60 @@
+.register-bg {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+}
+
+.customer-bg {
+  background-image: linear-gradient(
+      rgba(0,0,0,0.6),
+      rgba(0,0,0,0.6)
+    ),
+    url("https://images.unsplash.com/photo-1503376780353-7e6692767b70");
+}
+
+.admin-bg {
+  background-image: linear-gradient(
+      rgba(0,0,0,0.7),
+      rgba(0,0,0,0.7)
+    ),
+    url("https://images.unsplash.com/photo-1549924231-f129b911e442");
+}
+
+.register-card {
+  background: #0b0f1a;
+  padding: 40px;
+  width: 380px;
+  border-radius: 12px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.6);
+}
+
+.register-card h2,
+.register-card p {
+  text-align: center;
+  color: white;
+}
+
+.register-card input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #111;
+  border: none;
+  color: white;
+  border-radius: 6px;
+}
+
+.register-card button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background: #2563eb;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}

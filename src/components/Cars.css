@@ -1,0 +1,384 @@
+/* ===== PAGE ===== */
+.cars-page {
+  padding: 50px 6%;
+  background: #ffffff;
+  min-height: 100vh;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ===== HEADER ===== */
+.cars-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.cars-header h1 {
+  font-size: 38px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  color: #111;
+}
+
+.cars-header p {
+  color: #888;
+  font-size: 15px;
+  margin-top: 6px;
+}
+
+/* ===== FILTER BAR ===== */
+.cars-filters {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  align-items: flex-end;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  background: #f9f9f9;
+  border: 1px solid #ebebeb;
+  border-radius: 14px;
+  padding: 20px 24px;
+}
+
+/* Each labeled group */
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 160px;
+}
+
+.filter-group label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #888;
+}
+
+.filter-group select {
+  padding: 10px 16px;
+  border-radius: 30px;
+  border: 1px solid #e0e0e0;
+  background: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  color: #111;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 36px;
+}
+
+.filter-group select:focus,
+.filter-group select:hover {
+  border-color: #111;
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.06);
+}
+
+/* Clear Filters button */
+.filter-clear {
+  padding: 10px 22px;
+  border-radius: 30px;
+  border: 1px solid #111;
+  background: transparent;
+  color: #111;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  align-self: flex-end;
+  white-space: nowrap;
+}
+
+.filter-clear:hover {
+  background: #111;
+  color: #fff;
+}
+
+/* Results count */
+.cars-count {
+  text-align: center;
+  font-size: 13px;
+  color: #aaa;
+  margin-bottom: 40px;
+  font-weight: 400;
+}
+
+/* ===== GRID ===== */
+.cars-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 48px;
+}
+
+@media (max-width: 900px) {
+  .cars-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .cars-filters {
+    padding: 16px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .filter-group { min-width: unset; }
+  .filter-clear { width: 100%; text-align: center; }
+}
+
+
+/* ===== CARD ===== */
+.car-card {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 0; /* sharp edges */
+  overflow: hidden;
+}
+
+/* ===== IMAGE ===== */
+.car-image {
+  width: 100%;
+  height: 300px;
+  background: #f5f5f5;
+  overflow: hidden;
+}
+
+.car-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  cursor: pointer;
+  transition: transform 0.6s ease;
+}
+
+/* Smooth zoom on hover */
+.car-card:hover .car-image img {
+  transform: scale(1.08);
+}
+
+/* ===== INFO ===== */
+.car-info {
+  padding: 22px 24px 26px;
+}
+
+.car-info .brand {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+.car-info h3 {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.car-info .fuel {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* ===== PRICE ===== */
+.price {
+  display: block;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 18px 0 22px;
+  color: #000;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.car-actions {
+  display: flex;
+  gap: 16px;
+}
+
+/* Default: black */
+.car-actions button {
+  flex: 1;
+  padding: 13px 0;
+  font-size: 15px;
+  font-weight: 500;
+  border: 1px solid #000;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Hover: white */
+.car-actions button:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* ===== IMAGE MODAL ===== */
+.image-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+/* Close button */
+.image-modal .close {
+  position: fixed;
+  top: 18px;
+  right: 24px;
+  font-size: 30px;
+  color: #fff;
+  cursor: pointer;
+  z-index: 10000;
+}
+
+/* Modal image */
+.image-modal img {
+  max-width: 90%;
+  max-height: 90%;
+}
+
+/* Nav buttons */
+.image-modal .nav {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 48px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.image-modal .nav.left {
+  left: 30px;
+}
+
+.image-modal .nav.right {
+  right: 30px;
+}
+
+/* ===== FORM MODALS ===== */
+.form-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.form-modal-content {
+  background: #fff;
+  width: 90%;
+  max-width: 450px;
+  padding: 40px 30px;
+  position: relative;
+  border-radius: 4px; /* subtle modern corner */
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+.form-modal-content .close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #888;
+  transition: color 0.2s;
+}
+
+.form-modal-content .close-btn:hover {
+  color: #000;
+}
+
+.form-modal-content h2 {
+  font-size: 26px;
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: #111;
+}
+
+.form-modal-content p {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.form-modal-content .form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.form-modal-content .form-group label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #444;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-modal-content input,
+.form-modal-content textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s;
+  box-sizing: border-box; /* IMPORTANT: fixes overflow */
+}
+
+.form-modal-content input:focus,
+.form-modal-content textarea:focus {
+  border-color: #000;
+  box-shadow: 0 0 0 1px #000; /* sharp focus outline */
+}
+
+.form-modal-content .submit-btn {
+  width: 100%;
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 10px;
+}
+
+.form-modal-content .submit-btn:hover {
+  background: #333;
+}
+
+/* ===== SCROLL REVEAL ANIMATIONS ===== */
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.scroll-reveal.reveal {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+

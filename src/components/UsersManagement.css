@@ -1,0 +1,110 @@
+.users-page {
+  padding: 50px 8%;
+  background: #f6f7fb;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+}
+
+/* HEADER */
+.users-header h1 {
+  font-size: 38px;
+  font-weight: 300;
+  margin-bottom: 6px;
+}
+
+.users-header p {
+  color: #666;
+  margin-bottom: 40px;
+}
+
+/* STATS */
+.users-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 50px;
+}
+
+.stat-box {
+  background: linear-gradient(135deg, #111, #2c2c2c);
+  color: #fff;
+  padding: 26px;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+
+.stat-box h4 {
+  font-size: 14px;
+  color: #bbb;
+  margin-bottom: 10px;
+}
+
+.stat-box span {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+/* TABLE */
+.users-table-wrapper {
+  background: #fff;
+  padding: 24px;
+  border-radius: 14px;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.users-table th {
+  text-align: left;
+  padding: 14px;
+  background: #111;
+  color: #fff;
+  font-weight: 400;
+}
+
+.users-table td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.users-table tr:hover {
+  background: #f5f5f5;
+}
+
+/* ROLE BADGES */
+.role {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.role.customer {
+  background: #e6f4ea;
+  color: #1e7f34;
+}
+
+.role.admin {
+  background: #e7f0ff;
+  color: #0b5ed7;
+}
+
+/* EMPTY */
+.empty {
+  text-align: center;
+  color: #777;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .users-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .users-page {
+    padding: 30px 20px;
+  }
+}

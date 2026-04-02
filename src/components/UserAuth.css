@@ -1,0 +1,280 @@
+/* ================= IMPRESSIVE FULL-BLEED LUXURY AUTH ================= */
+.luxury-auth-wrapper {
+  position: relative;
+  height: calc(100vh - 80px); /* Exactly fits screen under navbar */
+  min-height: calc(100vh - 80px);
+  max-height: calc(100vh - 80px);
+  width: 100vw;
+  overflow: hidden;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background: #000000;
+}
+
+/* ================= FULL SCREEN IMAGE BACKGROUND ================= */
+.luxury-auth-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 8%;
+  color: #ffffff;
+}
+
+/* Highly specific, cinematic Unsplash images matching the exact vibe of the references */
+.login-image {
+  /* Gorgeous luxury car interior dashboard */
+  background-image: url("https://images.unsplash.com/photo-1606152421802-db97b9c7a11b?q=80&w=2600&auto=format&fit=crop");
+}
+
+.register-image {
+  /* Majestic luxury sedan in architectural/scenic landscape */
+  background-image: url("https://images.unsplash.com/photo-1563720223185-11003d516935?q=80&w=2600&auto=format&fit=crop"); 
+}
+
+/* Cinematic Gradient to ensure text readability on the left */
+.luxury-auth-image::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.85) 0%, rgba(0,0,0,0.3) 50%, transparent 100%);
+  z-index: 1;
+}
+
+.auth-image-overlay {
+  position: relative;
+  z-index: 2;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  
+  /* ANIMATION */
+  opacity: 0;
+  animation: fadeSlideUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.logo-container svg {
+  width: 32px;
+  height: 32px;
+  fill: #fff;
+}
+
+.logo-container span {
+  font-size: 15px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.auth-image-overlay h1 {
+  font-size: clamp(38px, 4vw, 56px);
+  font-weight: 300;
+  margin-bottom: 16px;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+}
+
+.auth-image-overlay p {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 420px;
+  line-height: 1.6;
+}
+
+/* ================= GLASSMORPHISM FORM SIDEBAR ================= */
+.luxury-auth-form-side {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  max-width: 460px;
+  height: 100%;
+  background: rgba(10, 10, 10, 0.75);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+  border-left: 1px solid rgba(255, 255, 255, 0.08); /* Subtle glass edge */
+  z-index: 5;
+  color: #ffffff;
+  padding: 0 45px; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.form-content {
+  width: 100%;
+  
+  /* ANIMATION delay so it loads after the background */
+  opacity: 0;
+  animation: fadeSlideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
+}
+
+.login-title {
+  font-size: 30px;
+  font-weight: 300;
+  margin-bottom: 8px;
+}
+
+.login-sub {
+  font-size: 14px;
+  color: #aaaaaa;
+  margin-bottom: 40px;
+}
+
+/* Clean Form Fields for Dark Theme */
+.user-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group {
+  margin-bottom: 24px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 0;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  font-size: 15px;
+  background: transparent;
+  color: #ffffff;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.input-group input::placeholder {
+  color: #777777;
+  font-weight: 400;
+}
+
+.input-group input:focus {
+  border-bottom: 1px solid #ffffff;
+}
+
+/* Official Button styling */
+.luxury-btn {
+  width: 100%;
+  padding: 16px;
+  margin-top: 15px;
+  background: #ffffff;
+  color: #000000;
+  border: none;
+  border-radius: 0; 
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.luxury-btn:hover {
+  background: #e2e2e2;
+  transform: translateY(-2px);
+}
+
+/* Error Text */
+.error-msg {
+  color: #ff4d4d;
+  background: rgba(255, 77, 77, 0.1);
+  padding: 12px;
+  font-size: 13px;
+  border-left: 2px solid #ff4d4d;
+  margin-bottom: 24px;
+}
+
+/* Switch Links */
+.auth-switch {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 13px;
+  color: #aaaaaa;
+}
+
+.auth-switch span {
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  border-bottom: 1px solid transparent;
+  transition: border-bottom 0.2s ease;
+}
+
+.auth-switch span:hover {
+  border-bottom: 1px solid #ffffff;
+}
+
+/* KEYFRAMES FOR SMOOTH LOAD */
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .luxury-auth-wrapper {
+    display: block;
+    overflow-y: auto;
+    height: auto;
+    min-height: calc(100vh - 80px);
+    max-height: none;
+  }
+
+  .luxury-auth-image {
+    position: relative;
+    height: 40vh;
+    padding: 30px 6%;
+    justify-content: flex-end;
+  }
+  
+  /* Gradient fix for mobile */
+  .luxury-auth-image::before {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, transparent 80%);
+  }
+
+  .auth-image-overlay {
+    width: 100%;
+  }
+
+  .auth-image-overlay h1 {
+    font-size: 32px;
+  }
+
+  .auth-image-overlay p {
+    font-size: 14px;
+    margin-bottom: 0;
+  }
+
+  .logo-container {
+    margin-bottom: auto;
+  }
+
+  .luxury-auth-form-side {
+    position: relative;
+    max-width: 100%;
+    height: auto;
+    border-left: none;
+    background: #000000; /* Solid black for mobile form */
+    backdrop-filter: none;
+    padding: 40px 8%;
+  }
+}

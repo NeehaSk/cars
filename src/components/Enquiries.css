@@ -1,0 +1,381 @@
+/* ===================================================
+   ADMIN ENQUIRIES & BOOKINGS — Professional Style
+=================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+/* ── PAGE ── */
+.adm-page {
+  min-height: 100vh;
+  background: #f5f5f7;
+  padding: 60px 5%;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ── SECTION HEADER ── */
+.adm-section-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.adm-section-icon {
+  width: 48px;
+  height: 48px;
+  background: #000;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.adm-section-icon svg {
+  width: 22px;
+  height: 22px;
+  color: #fff;
+}
+
+.adm-section-header h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #111;
+  margin: 0 0 3px;
+  letter-spacing: -0.3px;
+}
+
+.adm-section-header p {
+  font-size: 13px;
+  color: #888;
+  margin: 0;
+}
+
+.adm-count {
+  margin-left: auto;
+  background: #000;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 14px;
+  border-radius: 20px;
+}
+
+/* ── EMPTY ── */
+.adm-empty {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  color: #aaa;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* ══════════════════════════════════════
+   ENQUIRY CARDS
+══════════════════════════════════════ */
+.adm-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.adm-card {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 16px;
+  padding: 24px;
+  border-left: 3px solid #e0e0e0;
+  transition: box-shadow 0.2s, border-left-color 0.2s;
+}
+
+.adm-card:hover {
+  box-shadow: 0 6px 24px rgba(0,0,0,0.07);
+}
+
+.adm-card--replied {
+  border-left-color: #16a34a;
+}
+
+/* Card top row */
+.adm-card-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+/* Avatar circle */
+.adm-avatar {
+  width: 42px;
+  height: 42px;
+  background: #111;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.adm-customer-info {
+  flex: 1;
+}
+
+.adm-name {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111;
+}
+
+.adm-email {
+  display: block;
+  font-size: 12px;
+  color: #888;
+  margin-top: 2px;
+}
+
+.adm-card-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+}
+
+.adm-card-date {
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* Car tag */
+.adm-car-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #f4f4f4;
+  color: #555;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 14px;
+}
+
+/* Message boxes */
+.adm-msg-box {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.adm-reply-box {
+  background: #f0fdf4;
+  border: 1px solid #dcfce7;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.adm-msg-label {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #aaa;
+  margin-bottom: 6px;
+}
+
+.adm-reply-box .adm-msg-label { color: #166534; }
+
+.adm-msg-box p,
+.adm-reply-box p {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.adm-reply-box p { color: #14532d; }
+
+/* Status badges */
+.adm-badge {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.adm-badge--pending  { background: #fef3c7; color: #92400e; }
+.adm-badge--replied  { background: #f0fdf4; color: #166534; }
+.adm-badge--cancelled { background: #fef2f2; color: #991b1b; }
+
+/* Reply form */
+.adm-reply-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  resize: vertical;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+  background: #fafafa;
+}
+
+.adm-reply-form textarea:focus {
+  border-color: #000;
+  background: #fff;
+}
+
+.adm-reply-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.adm-btn-send {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.adm-btn-send:hover { background: #222; }
+
+.adm-btn-cancel {
+  background: #f3f4f6;
+  color: #444;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.adm-btn-cancel:hover { background: #e5e7eb; }
+
+.adm-btn-reply {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  color: #111;
+  border: 1px solid #d0d0d0;
+  padding: 9px 20px;
+  border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.adm-btn-reply:hover {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+/* ══════════════════════════════════════
+   BOOKINGS TABLE
+══════════════════════════════════════ */
+.adm-table-wrap {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.04);
+}
+
+.adm-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+}
+
+.adm-table thead {
+  background: #fafafa;
+  border-bottom: 1px solid #eee;
+}
+
+.adm-table th {
+  padding: 14px 18px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #888;
+}
+
+.adm-table tbody tr {
+  border-bottom: 1px solid #f0f0f0;
+  transition: background 0.15s;
+}
+
+.adm-table tbody tr:last-child { border-bottom: none; }
+.adm-table tbody tr:hover { background: #fafafa; }
+
+.adm-table td {
+  padding: 16px 18px;
+  color: #333;
+  vertical-align: middle;
+}
+
+.adm-td-muted { color: #888; font-size: 13px; }
+
+/* Status dropdown */
+.adm-status-select {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: capitalize;
+  cursor: pointer;
+  outline: none;
+  border: 1px solid transparent;
+  transition: all 0.2s;
+}
+
+.adm-status--pending  { background: #fef3c7; color: #92400e; border-color: #fde68a; }
+.adm-status--confirmed { background: #f0fdf4; color: #166534; border-color: #bbf7d0; }
+.adm-status--cancelled { background: #fef2f2; color: #991b1b; border-color: #fecaca; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .adm-page { padding: 40px 5%; }
+  .adm-card-top { flex-wrap: wrap; }
+  .adm-card-right { align-items: flex-start; }
+
+  .adm-table thead { display: none; }
+  .adm-table, .adm-table tbody, .adm-table tr, .adm-table td { display: block; }
+  .adm-table tr { padding: 16px 18px; border-bottom: 1px solid #eee; }
+  .adm-table td { padding: 6px 0; border: none; }
+  .adm-table td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #aaa;
+    margin-bottom: 3px;
+  }
+}

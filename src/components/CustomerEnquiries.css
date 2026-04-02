@@ -1,0 +1,398 @@
+/* ===================================================
+   CUSTOMER ENQUIRIES — Professional Corporate Style
+=================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+.ce-page {
+  min-height: 100vh;
+  background: #f5f5f7;
+  padding: 60px 5%;
+  font-family: 'Inter', sans-serif;
+}
+
+.ce-container {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+/* ── PAGE HEADER ── */
+.ce-page-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 48px;
+}
+
+.ce-page-icon {
+  width: 52px;
+  height: 52px;
+  background: #000;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ce-page-icon svg {
+  width: 24px;
+  height: 24px;
+  color: #fff;
+}
+
+.ce-page-header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #111;
+  margin: 0 0 4px;
+  letter-spacing: -0.4px;
+}
+
+.ce-page-header p {
+  font-size: 14px;
+  color: #888;
+  margin: 0;
+}
+
+/* ── LOADING ── */
+.ce-state {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #888;
+  font-size: 14px;
+  padding: 40px 0;
+}
+
+.ce-spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #e0e0e0;
+  border-top-color: #000;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ── EMPTY ── */
+.ce-empty {
+  text-align: center;
+  padding: 80px 20px;
+  color: #aaa;
+}
+
+.ce-empty svg {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 16px;
+  color: #ccc;
+}
+
+.ce-empty h3 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #555;
+  margin: 0 0 8px;
+}
+
+.ce-empty p {
+  font-size: 14px;
+  max-width: 340px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ── CARD LIST ── */
+.ce-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ── CARD ── */
+.ce-card {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #e8e8e8;
+  overflow: hidden;
+  transition: box-shadow 0.25s ease;
+}
+
+.ce-card:hover {
+  box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+}
+
+.ce-card--replied {
+  border-left: 3px solid #000;
+}
+
+/* ── CARD HEADER ── */
+.ce-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px 18px;
+}
+
+.ce-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.ce-car-icon {
+  width: 40px;
+  height: 40px;
+  background: #f4f4f4;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ce-car-icon svg {
+  width: 20px;
+  height: 20px;
+  color: #555;
+}
+
+.ce-car-name {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111;
+  letter-spacing: -0.2px;
+}
+
+.ce-date {
+  display: block;
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 2px;
+}
+
+/* ── STATUS BADGE ── */
+.ce-badge {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 5px 14px;
+  border-radius: 20px;
+}
+
+.ce-badge--pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.ce-badge--replied {
+  background: #f0fdf4;
+  color: #166534;
+}
+
+.ce-badge--cancelled {
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+/* ── DIVIDER ── */
+.ce-divider {
+  height: 1px;
+  background: #f0f0f0;
+  margin: 0 24px;
+}
+
+/* ── THREAD ── */
+.ce-thread {
+  padding: 20px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ── BUBBLES ── */
+.ce-bubble {
+  border-radius: 12px;
+  padding: 14px 18px;
+}
+
+.ce-bubble-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 8px;
+}
+
+.ce-bubble p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.ce-bubble--you {
+  background: #f5f5f7;
+  color: #333;
+  border-radius: 12px 12px 12px 2px;
+}
+
+.ce-bubble--you .ce-bubble-label {
+  color: #888;
+}
+
+.ce-bubble--admin {
+  background: #f0fdf4;
+  border: 1px solid #dcfce7;
+  color: #14532d;
+  border-radius: 12px 12px 2px 12px;
+}
+
+.ce-bubble--admin .ce-bubble-label {
+  color: #166534;
+}
+
+/* ── AWAITING ── */
+.ce-awaiting {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  color: #aaa;
+  padding: 6px 0;
+}
+
+.ce-awaiting svg {
+  color: #ccc;
+}
+
+/* ── SECTIONS ── */
+.ce-section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 24px;
+}
+
+.ce-section-title h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111;
+  margin: 0;
+}
+
+.ce-section-title span {
+  font-size: 13px;
+  color: #888;
+}
+
+/* ── TESTDRIVES ── */
+.ce-testdrive-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 16px;
+}
+
+.ce-td-card {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #eee;
+  padding: 24px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  transition: all 0.25s ease;
+}
+
+.ce-td-visual {
+  width: 90px;
+  height: 60px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #f8f8f8;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+.ce-td-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ce-td-no-img svg {
+  width: 22px;
+  height: 22px;
+  color: #ddd;
+}
+
+.ce-td-card:hover {
+  border-color: #000;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+.ce-td-info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex-grow: 1;
+}
+
+.ce-td-car strong {
+  display: block;
+  font-size: 16px;
+  color: #111;
+}
+
+.ce-td-car span {
+  font-size: 13px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ce-td-time {
+  display: flex;
+  gap: 20px;
+}
+
+.ce-td-date-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.ce-date-lbl {
+  font-size: 10px;
+  text-transform: uppercase;
+  color: #aaa;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  margin-bottom: 2px;
+}
+
+.ce-td-date-box strong {
+  font-size: 14px;
+  color: #333;
+}
+
+.ce-badge--confirmed {
+  background: #ecfdf5;
+  color: #059669;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 600px) {
+  .ce-page { padding: 40px 5%; }
+  .ce-card-header { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .ce-page-header h1 { font-size: 22px; }
+  .ce-testdrive-list { grid-template-columns: 1fr; }
+  .ce-td-card { flex-direction: column; align-items: flex-start; gap: 20px; }
+}

@@ -1,0 +1,181 @@
+.navbar-main {
+  background: #0b0b14;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #1a1a2e;
+}
+
+.nav-container {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ===== TITLE ===== */
+.nav-title {
+  color: #fff;
+  font-family: "Times New Roman", serif;
+  letter-spacing: 2px;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* ===== TOGGLER ===== */
+.nav-toggle {
+  display: none;
+  font-size: 22px;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* ===== MENU ===== */
+.nav-menu {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li {
+  position: relative;
+}
+
+/* ===== LARGE SCREEN STYLE ===== */
+.nav-menu span {
+  display: inline-block;
+  padding: 8px 22px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.35);
+  color: #eaeaea;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-menu span:hover {
+  background: rgba(255,255,255,0.12);
+  transform: translateY(-2px);
+}
+
+/* ===================== ADDED ===================== */
+/* ===== NavLink SAME STYLE AS SPAN ===== */
+.nav-menu a {
+  padding: 8px 22px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.35);
+  color: #eaeaea;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.nav-menu a:hover {
+  background: rgba(255,255,255,0.12);
+  transform: translateY(-2px);
+}
+
+/* ===== ACTIVE LINK (NavLink) ===== */
+.nav-menu li.active span,
+.nav-menu a.active {
+  background: rgba(255,255,255,0.18);
+  border-color: #fff;
+}
+
+/* ===== LOGOUT STYLE ===== */
+.nav-menu li.logout span {
+  border-color: #ff5a5a;
+  color: #ffb3b3;
+}
+
+.nav-menu li.logout span:hover {
+  background: rgba(255,90,90,0.15);
+}
+
+/* ===== DROPDOWN (DESKTOP) ===== */
+.dropdown-box {
+  position: absolute;
+  top: 130%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #151515;
+  border-radius: 10px;
+  min-width: 160px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+.dropdown-box div {
+  padding: 10px 14px;
+  cursor: pointer;
+  color: #eee;
+}
+
+.dropdown-box div:hover {
+  background: #222;
+}
+
+/* ================================================= */
+/* ================= MOBILE ONLY =================== */
+/* ================================================= */
+@media (max-width: 768px) {
+
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: #000;
+    flex-direction: column;
+    gap: 12px;
+    padding: 24px;
+    display: none;
+    border-top: 1px solid #1a1a1a;
+  }
+
+  .nav-menu.show {
+    display: flex;
+  }
+
+  /* REMOVE RADIUS IN MOBILE */
+  .nav-menu span,
+  .nav-menu a {
+    border: none;
+    border-radius: 0;
+    padding: 6px 0;
+  }
+
+  /* UNDERLINE STYLE IN MOBILE */
+  .nav-menu li.active span,
+  .nav-menu a.active,
+  .nav-menu span:hover,
+  .nav-menu a:hover {
+    border-bottom: 2px solid #fff;
+  }
+
+  /* DROPDOWN FIX MOBILE */
+  .dropdown-box {
+    position: static;
+    transform: none;
+    box-shadow: none;
+    border-radius: 6px;
+    margin-top: 6px;
+  }
+
+  .dropdown-box div {
+    padding: 10px;
+  }
+}

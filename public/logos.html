@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurora Logo Concepts (Expanded)</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #0f0f0f;
+      color: #ffffff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 60px 20px;
+    }
+    h1 {
+      margin-bottom: 50px;
+      font-weight: 300;
+      letter-spacing: 2px;
+      text-align: center;
+    }
+    .logos-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      max-width: 1200px;
+      width: 100%;
+    }
+    .logo-card {
+      background: #1a1a1a;
+      border: 1px solid #333;
+      border-radius: 12px;
+      padding: 50px 40px;
+      text-align: center;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .logo-card:hover {
+      transform: translateY(-5px);
+      border-color: #777;
+      box-shadow: 0 10px 30px rgba(255, 255, 255, 0.05);
+    }
+    .logo-card svg {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 25px;
+      fill: none;
+      stroke: #ffffff;
+    }
+    .logo-card h3 {
+      font-size: 18px;
+      margin-bottom: 15px;
+      font-weight: 500;
+      letter-spacing: 1px;
+    }
+    .logo-card p {
+      font-size: 14px;
+      color: #aaa;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>AURORA MOTORS LOGOS (EXPANDED)</h1>
+
+  <div class="logos-container">
+    
+    <!-- OPTION 1 -->
+    <div class="logo-card">
+      <svg viewBox="0 0 24 24" stroke-width="1.5">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M12 4l-6 14h3l3-7 3 7h3L12 4z" fill="currentColor" stroke="none" />
+      </svg>
+      <h3>1. The Luxury Badge</h3>
+      <p>A classic circular emblem representing legacy, balance, and power (similar to Mercedes or Lexus).</p>
+    </div>
+
+    <!-- OPTION 2 -->
+    <div class="logo-card">
+      <svg viewBox="0 0 24 24" fill="currentColor" stroke="none">
+        <path d="M12 2.5L2 19h4.5l5.5-9.5 5.5 9.5H22L12 2.5zm0 5.5l-3 5h6l-3-5z"/>
+      </svg>
+      <h3>2. The Aero Sweep</h3>
+      <p>An aggressive, futuristic, and highly aerodynamic design focused on performance (similar to Lucid or Tesla).</p>
+    </div>
+
+    <!-- OPTION 3 -->
+    <div class="logo-card">
+      <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linejoin="round">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+        <path d="M12 8l-3 5h6l-3-5z" fill="currentColor" stroke="none" />
+      </svg>
+      <h3>3. The Heritage Shield</h3>
+      <p>A bold, protective crest enclosing a sharp 'A'. It demands respect, similar to Porsche or Lamborghini.</p>
+    </div>
+
+    <!-- OPTION 4 -->
+    <div class="logo-card">
+      <svg viewBox="0 0 24 24" fill="currentColor" stroke="none">
+        <path d="M12 2L9 22h1.5l1.5-12 1.5 12H15L12 2z" />
+        <path d="M5 8l2 14h1.5L6.5 8H5z" />
+        <path d="M19 8l-2 14h-1.5L17.5 8H19z" />
+      </svg>
+      <h3>4. The Trident Crown</h3>
+      <p>Three striking vertical spires that form an abstract 'A' and a luxury crown. Very Maserati or Aston Martin.</p>
+    </div>
+
+    <!-- OPTION 5 -->
+    <div class="logo-card">
+      <svg viewBox="0 0 24 24" stroke-width="2">
+        <path d="M2 12h20" />
+        <path d="M12 4a8 8 0 00-8 8h16a8 8 0 00-8-8z" fill="currentColor" stroke="none" />
+      </svg>
+      <h3>5. The Aurora Dawn</h3>
+      <p>A rising sun or light bursting over a horizon. Takes the name "Aurora" elegantly and literally.</p>
+    </div>
+
+    <!-- OPTION 6 -->
+    <div class="logo-card">
+      <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linejoin="round">
+        <path d="M12 3l-8 15a2 2 0 002 2h12a2 2 0 002-2l-8-15z" />
+        <path d="M8 14h8" />
+        <path d="M12 3v17" />
+      </svg>
+      <h3>6. The Architect</h3>
+      <p>A perfectly divided triangular 'A'. Extremely clean, geometric, and modern, representing ultimate precision.</p>
+    </div>
+
+  </div>
+
+</body>
+</html>

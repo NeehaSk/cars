@@ -1,0 +1,74 @@
+.admin-dashboard {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+/* REPORT CARDS */
+.admin-reports {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.report-card {
+  background: linear-gradient(135deg, #111, #333);
+  color: #fff;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.report-card h5 {
+  font-size: 14px;
+  color: #bbb;
+  margin-bottom: 8px;
+}
+
+.report-card span {
+  font-size: 30px;
+  font-weight: 600;
+}
+
+/* TABLE IMAGE */
+.table-car-img {
+  width: 90px;
+  height: 55px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* FORM */
+.card input,
+.card select {
+  border-radius: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .admin-reports {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .admin-reports {
+    grid-template-columns: 1fr;
+  }
+
+  .table-car-img {
+    width: 70px;
+    height: 45px;
+  }
+}
+.admin-dashboard img.table-car-img {
+  width: 90px;
+  height: 55px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+  .admin-dashboard h3 {
+    text-align: center;
+  }
+}
